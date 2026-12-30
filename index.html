@@ -67,6 +67,15 @@ main{min-height:calc(100vh - 140px)}
 .hero .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .pics .sm{inset:auto 24px 24px auto;width:34%;height:55%;border:6px solid var(--cream);box-shadow:0 20px 40px rgba(0,0,0,.35)}
 .hero .cap{position:absolute;left:20px;bottom:20px;font-size:13px;color:#fff;background:rgba(0,0,0,.45);padding:4px 10px}
+.hero .kick{font-size:15px;letter-spacing:.3px;color:#f0d9cc!important}
+.btn.big{font-size:19px;padding:16px 28px}
+.hero .flowline{font-size:14px!important;color:#f0d9cc!important;margin:0}.hero .flowline i{font-style:normal;opacity:.6;margin:0 4px}
+.quick{padding-top:28px!important;padding-bottom:0!important}.qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.qt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:#fff;border:1.5px solid var(--line);padding:16px;cursor:pointer;font:inherit;color:var(--ink);transition:border-color .15s,transform .15s}.qt:hover{border-color:var(--red);transform:translateY(-2px)}
+.qt .qi{font-size:26px;line-height:1;margin-bottom:6px}.qt b{font-family:Oswald,Impact,sans-serif;font-size:19px;font-weight:600}.qt small{font-size:13px;color:var(--mute)}
+.exs.exrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.exrow .ex{flex:0 0 min(82%,340px);scroll-snap-align:start;padding:0;background:var(--maroon)}
+.exrow .exf{width:100%!important;margin:0!important;aspect-ratio:16/10}.exrow .exin{padding:14px 16px 16px}.exrow h3{font-size:24px!important;margin:8px 0 6px!important}.exrow .mt{font-size:14px;opacity:.9;margin:0}
+@media(max-width:700px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.qt{padding:14px}.qt b{font-size:17px}}
 .trio{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:#e9d6ca;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
 /* menu home */
 .mhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
@@ -290,6 +299,9 @@ a.btn{text-decoration:none;display:inline-block}
 .bhn,.alg{font-size:14px;margin:8px 0 0;color:var(--ink)}.alg{color:var(--maroon)}
 .asp img{object-fit:cover}
 /* v7: tanda sudah bayar (dari tombol pengunjung) */
+.waitbox{display:flex;gap:14px;align-items:center;background:#fff6e0;border:2px solid #c98a12;color:#5a3d05;padding:14px 18px;margin:0 0 8px}.waitbox b{display:block;font-family:Oswald,Impact,sans-serif;font-size:21px;font-weight:600}.waitbox p{margin:2px 0 0;font-size:15px}.waitbox .pk2{flex:none;width:40px;height:40px;border-radius:50%;background:#c98a12;color:#fff;display:grid;place-items:center;font-size:20px}
+.btn.locked{background:#d9d3cb!important;color:#6b625c!important;border-color:#d9d3cb!important;cursor:not-allowed}
+.ptrow{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid #d9d0c5;background:#fff;padding:12px 14px;margin:0 0 10px}.ptrow b{font-family:Oswald,Impact,sans-serif;font-size:22px;letter-spacing:1px}.ptrow small{display:block;color:#6b625c;font-size:13px;margin-top:2px}.ptrow .btn{flex:none}.ptmsg{min-height:20px;font-size:14px;margin:6px 0}
 .paidbox{display:flex;gap:14px;align-items:center;background:#e7f2ea;border:2px solid #2e7d4f;color:#173f28;padding:14px 18px;margin:0 0 8px}
 .paidbox .pk2{flex:none;width:40px;height:40px;border-radius:50%;background:#2e7d4f;color:#fff;display:grid;place-items:center;font-size:22px;font-weight:700}
 .paidbox b{display:block;font-family:Oswald,Impact,sans-serif;font-size:22px;font-weight:600}.paidbox p{margin:2px 0 0;font-size:15px}
@@ -354,21 +366,21 @@ a.btn{text-decoration:none;display:inline-block}
 <section class="slide" id="s-welcome">
  <div class="hero">
   <div class="txt">
-   <p style="font-size:15px;letter-spacing:.3px;color:#f0d9cc">Selasar Sunaryo Art Space · Bandung</p>
+   <p class="kick">Selasar Sunaryo Art Space · Bandung</p>
    <h1>A Taste of Art, A Feeling of Space</h1>
-   <p>Lebih dari sekadar menikmati kopi. Temukan pengalaman baru antara rasa, ruang, dan seni di Selasar Sunaryo Art Space.</p>
-   <div class="row">
-    <button class="btn light" data-go="tiket">Mulai kunjungan →</button>
-    <button class="btn line" data-go="menu">Lihat Menu Kopi Selasar</button>
-    <button class="btn line" data-go="feeling">Jelajahi Ruang</button>
-    <button class="btn line" data-go="koleksi">Koleksi Selasar</button>
-    <button class="btn line" data-go="info">Info &amp; Lokasi</button>
-   </div>
-   <div class="trio"><span>Art &amp; Exhibition</span><span>Space &amp; Experience</span><span>Culture &amp; Community</span></div>
+   <p>Seni, ruang, dan Kopi Selasar dalam satu kunjungan.</p>
+   <div><button class="btn light big" data-go="tiket">Mulai kunjungan →</button></div>
+   <p class="flowline">Tiket <i>›</i> Bayar <i>›</i> Jelajah <i>›</i> Kopi <i>›</i> Story</p>
   </div>
   <div class="pics"><img data-a="u_ruanga3" alt="Ruang A di Selasar Sunaryo Art Space"><img class="sm" data-a="u_kopi" alt="Kopi Selasar"><span class="cap">Selasar Sunaryo Art Space, Bandung</span></div>
  </div>
-<div class="wrap" style="padding-bottom:0"><p class="eyebrow">Cara pakai web ini</p><h2 class="exh">5 Langkah Kunjunganmu</h2><nav class="stepper flowov" id="flowov"></nav></div>
+<div class="wrap quick"><p class="eyebrow">Atau lihat-lihat dulu</p><div class="qgrid">
+ <button class="qt" data-go="menu"><span class="qi" aria-hidden="true">☕</span><b>Menu Kopi Selasar</b><small>Harga dan pilihan menu</small></button>
+ <button class="qt" data-go="feeling"><span class="qi" aria-hidden="true">🏛️</span><b>Ruang pamer</b><small>Enam ruang dan area</small></button>
+ <button class="qt" data-go="koleksi"><span class="qi" aria-hidden="true">🖼️</span><b>Koleksi</b><small>Karya pilihan Selasar</small></button>
+ <button class="qt" data-go="info"><span class="qi" aria-hidden="true">📍</span><b>Info &amp; lokasi</b><small>Jam buka dan arah</small></button>
+</div></div>
+<nav id="flowov" hidden></nav>
 <div id="pameran"></div>
 </section>
 
@@ -400,6 +412,7 @@ a.btn{text-decoration:none;display:inline-block}
 <section class="slide" id="s-tiket"><div class="wrap"><p class="eyebrow">Selasar Sunaryo Art Space</p><h1 style="font-size:clamp(34px,5vw,52px)">Tiket &amp; Paket</h1><p class="lead">Pilih tiket masuk, atau paket tiket + menu Kopi Selasar. Total harga muncul di bawah saat kamu memilih. Info resmi tiket dan acara ada di Linktree Selasar Sunaryo Art Space.</p><div id="tiketwrap"></div></div></section>
 <section class="slide" id="s-pilihmenu"><div class="wrap" id="pilihwrap"></div></section>
 <section class="slide" id="s-pesanan"><div class="wrap" id="pesananwrap"></div></section>
+<section class="slide" id="s-petugas"><div class="wrap" id="petugaswrap"></div></section>
 <section class="slide" id="s-kopi"><div class="wrap" id="kopiwrap"></div></section>
 <section class="slide" id="s-selesai"><div class="wrap">
  <p class="eyebrow">Selesaikan perjalanan</p><h1 style="font-size:clamp(34px,5vw,52px)">Terima Kasih Sudah Berkunjung</h1>
@@ -611,7 +624,7 @@ bahagia:{t:"Amphitheater",s:"Culture & Community",bg:"var(--bahagia)",ic:"bahagi
  x:["Duduk di undakan dan amati suasana sekitar.","Datang bersama teman dan ceritakan karya favorit masing-masing.","Cek jadwal pertunjukan di front desk.","Abadikan momen bersama di sudut favoritmu."]}};
 const XT=[["Menjelajahi karya seni","ruang_a2"],["Menikmati suasana ruang","kopi_selasar"],["Menemukan karya yang menarik","ruang_sayap"],["Mengabadikan pengalaman","amphitheater"]];
 const PAGES=[["welcome","Selamat datang"],["tiket","Tiket & Paket"],["pilihmenu","Pilih Menu Paket"],["pesanan","Kode & Bayar"],["feeling","Jelajah Ruang"],["art-match","Ruang & Pameran"],["kopi","Kopi Selasar"],["selesai","Selesai"]];
-const PARENT={info:"welcome",koleksi:"welcome","art-experience":"art-match",menu:"kopi",coffee:"kopi","non-coffee":"kopi","savory-sweet":"kopi",meals:"kopi"};
+const PARENT={info:"welcome",koleksi:"welcome",petugas:"welcome","art-experience":"art-match",menu:"kopi",coffee:"kopi","non-coffee":"kopi","savory-sweet":"kopi",meals:"kopi"};
 // tombol Kembali: dari kategori menu balik ke daftar semua kategori, bukan ke halaman Kopi Selasar
 const BACK={...PARENT,coffee:"menu","non-coffee":"menu","savory-sweet":"menu",meals:"menu"};
 const STEPS=[["tiket","Tiket"],["pesanan","Bayar"],["feeling","Jelajah"],["kopi","Kopi Selasar"],["selesai","Selesai"]];
@@ -712,7 +725,7 @@ function go(name){
  document.querySelectorAll(".slide").forEach(s=>s.classList.toggle("on",s.id==="s-"+name));
  if(name==="art-match")renderMatch();
  if(name==="art-experience")renderExp();
- if(name==="menu")renderHomeRec();if(name==="tiket")renderTiket();if(name==="pilihmenu")renderPilih();if(name==="pesanan")renderPesanan();if(name==="kopi")renderKopi();
+ if(name==="menu")renderHomeRec();if(name==="tiket")renderTiket();if(name==="pilihmenu")renderPilih();if(name==="pesanan")renderPesanan();if(name==="petugas")renderPetugas();if(name==="kopi")renderKopi();
  try{if(location.hash!=="#"+name)history.replaceState(null,"","#"+name)}catch(e){}
  window.scrollTo({top:0,behavior:"instant"});renderNav();
 }
@@ -745,6 +758,11 @@ document.addEventListener("click",e=>{
  if(t.dataset.reset){Object.keys(Q).forEach(k=>delete Q[k]);Object.keys(PM).forEach(k=>delete PM[k]);Object.keys(AO).forEach(k=>delete AO[k]);KODE="";lastSig="";PAID.t=false;PAID.k=false;S.mood=null;save();saveK();renderMoods();go("welcome");return}
  if(t.dataset.room){S.mood=t.dataset.room;GI=0;save();renderMoods();renderMatch();renderNav();window.scrollTo({top:0,behavior:"instant"});return}
  if(t.dataset.kata){kirimKata();return}
+ if(t.dataset.locked){const m=$("#cekmsg");if(m)m.textContent="Tombol terbuka setelah petugas mengonfirmasi pembayaranmu.";cekStatus();return}
+ if(t.dataset.cek){cekStatus();return}
+ if(t.dataset.ptlunas){ptLunas(t.dataset.ptlunas,t);return}
+ if(t.dataset.ptmuat){ptMuat();return}
+ if(t.dataset.ptkeluar){PT.pin="";try{sessionStorage.removeItem("selasar_pt");localStorage.removeItem("selasar_pt_dev")}catch(e){};go("welcome");return}
  if(t.dataset.place){STORY.place=t.dataset.place;drawStory();return}
  if(t.dataset.tpl){STORY.tpl=t.dataset.tpl;drawStory();return}
  if(t.dataset.story){storyAct(t.dataset.story);return}
@@ -879,7 +897,8 @@ let EX=[{judul:"Peladang Berpindah",subjudul:"Pameran 45 Tahun Berkarya Garin Nu
 {judul:"Air Mata Air",subjudul:"Tujuh lukisan abstrak karya Sunaryo di Ruang A.",seniman:"Sunaryo",tanggal:"16 Apr – 31 Mei 2026",ruang:"Ruang A",status:"Telah berakhir",foto:"u_ruanga3"},
 {judul:"Setanah, Tak Diam",subjudul:"Menyoroti dinamika bumi dan karya seni terkait, bersama ParagonCorp.",ruang:"Bale Paragon",status:"Sedang berlangsung",foto:"u_bale8"}];
 function exCard(e){return `<article class="ex">${e.foto?`<img class="exf" src="${E(IMG(e.foto))}" alt="Foto pameran ${E(e.judul)}" loading="lazy">`:""}<span class="st ${/segera/i.test(e.status||"")?"soon":""}">${E(e.status||"Sedang berlangsung")}</span><h3>${E(e.judul)}</h3>${e.subjudul?`<p class="sj">${E(e.subjudul)}</p>`:""}<dl>${[["Seniman",e.seniman],["Kurator",e.kurator],["Tanggal",e.tanggal],["Pembukaan",e.pembukaan],["Ruang",e.ruang]].filter(x=>x[1]).map(x=>`<div><dt>${x[0]}</dt><dd>${E(x[1])}</dd></div>`).join("")}</dl>${e.pendukung?`<p class="sp">Didukung oleh ${E(e.pendukung)}</p>`:""}</article>`}
-function renderPameran(){const w=$("#pameran");if(w)w.innerHTML=EX.length?`<p class="eyebrow">Pameran di Selasar Sunaryo Art Space · ${EX.length} pameran</p><h2 class="exh">Pameran yang Sedang Berlangsung</h2><div class="exs">${EX.map(exCard).join("")}</div>`:""}
+function exMini(e){const ruang=e.ruang||"",tgl=e.tanggal||"";return `<article class="ex">${e.foto?`<img class="exf" src="${E(IMG(e.foto))}" alt="Foto pameran ${E(e.judul)}" loading="lazy">`:""}<div class="exin"><span class="st ${/segera/i.test(e.status||"")?"soon":""}">${E(e.status||"Sedang berlangsung")}</span><h3>${E(e.judul)}</h3><p class="mt">${ruang?"📍 "+E(ruang):""}${ruang&&tgl?" · ":""}${tgl?E(tgl):""}</p></div></article>`}
+function renderPameran(){const w=$("#pameran");if(!w)return;const L=EX.filter(e=>!/berakhir|selesai/i.test(e.status||""));w.innerHTML=L.length?`<p class="eyebrow">Pameran di Selasar · geser untuk melihat semua</p><h2 class="exh">Sedang Berlangsung</h2><div class="exs exrow">${L.map(exMini).join("")}</div>`:""}
 function roomEx(md){const t=md.t.toLowerCase(),t2=t.replace(/^ruang\s+/,"");const l=EX.filter(e=>{const r=(e.ruang||"").toLowerCase();return r.includes(t)||(t2.length>2&&t2!==t&&r.includes(t2))});return l.length?`<div class="sec"><h2>Sedang di ${E(md.t)}</h2>${l.map(exCard).join("")}</div>`:""}
 const DETAIL={"ginger": ["Kopi, jahe.", "", "Kalau udara Dago lagi sejuk, secangkir kopi jahe hangat ini pas banget. Paling enak diseruput pelan-pelan sambil nikmatin hujan sore atau habis keliling galeri."], "affogato": ["Espresso panas, es krim vanilla.", "Susu", "Bingung mau kopi atau dessert? Ambil dua-duanya. Espresso panas disiram ke es krim vanilla, cocok jadi penutup makan bareng orang terdekat."], "vietnam": ["Kopi pekat, susu kental manis.", "Susu", "Buat kamu yang butuh semangat tapi tetap mau yang manis. Kopi pekat dan susu kental manis ini cocok nemenin obrolan panjang atau kerja yang butuh fokus."], "kopisusu": ["Kopi, susu, pemanis.", "Susu", "Pilihan paling aman buat yang baru pertama mampir. Manis, lembut, dan rasanya familiar, enak dinikmati santai bareng teman sambil nunggu makanan datang."], "flavlatte": ["Espresso, susu, sirup rasa pilihan.", "Susu", "Satu latte, tiga pilihan mood: Brown Sugar yang manis karamel, Choco buat pencinta cokelat, atau Hazelnut yang harum. Cocok buat me-time sambil baca buku di sudut kafe."], "icedsoda": ["Kopi, air soda, es.", "", "Soda yang segar ketemu kopi yang pahitnya ringan, pas buat siang yang terik. Enak diminum habis jalan-jalan keliling area Selasar."], "selcap": ["Espresso, susu, busa susu.", "Susu", "Racikan khas Selasar yang wajib dicoba waktu berkunjung. Busa susunya lembut, kopinya kuat, pas buat ngobrolin karya seni yang barusan kamu lihat."], "latte": ["Espresso, susu.", "Susu", "Buat pagi yang mau dimulai pelan-pelan. Lembut dan creamy, cocok nemenin sarapan atau ngobrol santai bareng keluarga."], "americano": ["Espresso, air.", "", "Bersih, ringan, nggak pakai basa-basi. Pas buat yang mau nikmatin rasa kopi apa adanya sambil kerja atau baca."], "toebroek": ["Bubuk kopi, air panas.", "", "Toebroek itu ejaan lama kopi tubruk, cara ngopi zaman dulu: bubuk kopi langsung diseduh, rasanya pekat dan tegas, ampasnya mengendap di dasar gelas. Nikmati pelan-pelan, rasanya kayak ngopi di teras rumah."], "espresso": ["Kopi murni.", "", "Satu tegukan kecil yang langsung kasih tenaga. Pilih Single (25K) atau Double (32K) kalau butuh fokus cepat sebelum lanjut aktivitas."], "cappuccino": ["Espresso, susu, busa susu, taburan bubuk cokelat.", "Susu", "Kopi klasik yang nggak pernah salah. Rasa kopi dan susunya seimbang, cocok buat ngobrol santai bareng teman."], "artist": ["Espresso, rempah, susu, krim, kayu manis.", "Susu", "Sesuai namanya, ini kopi andalan Selasar buat yang lagi cari inspirasi. Rempahnya hangat, creamy, dengan sentuhan kayu manis. Enak diminum sambil berkarya atau melamun di tengah suasana galeri."], "icedlemon": ["Kopi hitam, irisan lemon, es.", "", "Kopi hitam dingin dengan irisan lemon yang segar dan agak asam. Bikin pikiran segar lagi di siang hari tanpa terasa berat."], "choco": ["Cokelat, susu. Ukuran: Regular.", "Susu", "Disukai semua umur. Manis dan creamy, cocok buat si kecil yang ikut berkunjung bareng keluarga, atau kamu yang lagi nggak mau kopi."], "lychee": ["Teh, leci, es.", "", "Leci yang manis dan harum di dalam teh dingin. Pas buat santai di area terbuka sambil lihat pepohonan hijau."], "lemontea": ["Teh, lemon.", "", "Teh klasik dengan perasan lemon segar. Pesan yang hangat buat sore mendung, yang dingin buat siang terik."], "icedtea": ["Teh, es.", "", "Simpel, segar, dan selalu bisa diandalkan. Cocok sama makanan apa pun yang kamu pesan."], "hottea": ["Teh, air panas.", "", "Pilih teko kalau mau berbagi bareng teman atau ngobrol lama, pilih cangkir kalau lagi santai sendirian."], "matcha": ["Matcha (teh hijau bubuk), susu.", "Susu", "Buat kamu yang mau rehat dari kopi tapi tetap butuh teman santai. Matcha yang pahit segar ketemu susu yang lembut, pas buat me-time sore hari."], "italsoda": ["Air soda, sirup rasa, es.", "", "Warna-warni, manis, dan bersoda, minuman ceria buat hari yang cerah. Seru buat bersulang bareng teman."], "mineral": ["Air mineral.", "", "Air mineral kemasan untuk menemani hidanganmu."], "milkshake": ["Susu, es krim, pilihan rasa.", "Susu", "Hadiah kecil buat diri sendiri atau favorit anak-anak waktu liburan keluarga. Kental, manis, creamy, pilih Choc Cookies, Vanilla, atau Strawberry."], "longan": ["Teh, buah lengkeng, rempah, irisan jeruk.", "", "Rempah, lengkeng yang manis, dan irisan jeruk bikin rasanya hangat sekaligus segar. Cocok nemenin ngobrol santai dari sore sampai malam."], "artisan": ["Bunga dan daun pilihan, disajikan dalam teko kaca.", "", "Satu teko kaca cukup buat beberapa gelas, pas dinikmati bareng teman sambil ngobrol lama. Butterfly Pea & Green yang ringan dan menenangkan, Roselle yang merah dan asam segar, atau Green Leaves yang bersih dan menyegarkan."], "chstrips": ["Ayam, tepung bumbu, minyak goreng.", "Gluten (tepung)", "Renyah di luar, lembut di dalam, dan paling seru dimakan rame-rame. Camilan andalan waktu kumpul bareng teman sambil nunggu makanan utama."], "fries": ["Kentang goreng, bumbu tabur pilihan.", "Susu (varian Cheese)", "Camilan sejuta umat yang selalu jadi rebutan di meja. Pilih bumbunya sesuai selera: Chilli Herbs, Cheese, BBQ, atau Cajun. Varian Chilli Herbs dan Cajun bertanda * (sedikit pedas)."], "fries3": ["Kentang goreng, tiga bumbu tabur.", "Susu (varian Cheese)", "Nggak perlu debat soal rasa, ada tiga bumbu dalam satu porsi jadi semua kebagian favoritnya. Cocok buat dimakan rombongan."], "friesgp": ["Kentang goreng, bawang putih, keju parmesan.", "Susu", "Aroma bawang putih dan gurihnya parmesan bikin kentang goreng biasa naik kelas. Teman ngopi yang pas di sore hari."], "quesa": ["Tortilla, daging atau ayam (pilih salah satu), paprika, jamur, keju mozzarella.", "Gluten, susu", "Tortilla panggang isi daging atau ayam, paprika, jamur, dan mozzarella yang meleleh. Bisa dibagi jadi camilan atau dimakan sendiri waktu tiba-tiba lapar."], "cinbanana": ["Pisang, kayu manis.", "", "Pisang manis dengan aroma kayu manis yang hangat, kayak camilan buatan rumah. Paling pas ditemani kopi hitam atau teh hangat."], "icecream": ["Es krim, saus chocoffee (cokelat dan kopi).", "Susu", "Dessert buat pencinta kopi: es krim dingin disiram saus cokelat dan kopi. Penutup manis setelah makan bareng."], "bananas": ["Pisang, adonan tepung, gula halus, es krim vanilla.", "Gluten (tepung), susu", "Pisang goreng yang hangat dan renyah ketemu es krim vanilla yang dingin. Camilan nostalgia yang enak dibagi bareng keluarga atau teman."], "balabala": ["Sayuran (kol, wortel, daun bawang), adonan tepung, cabai hijau, saus kacang.", "Gluten (tepung), kacang", "Gorengan sayur khas Sunda yang selalu bikin kangen, dicocol saus kacang yang manis gurih. Paling nikmat dimakan hangat waktu hujan, ditemani kopi tubruk atau teh panas."], "cibai": ["Adonan tepung berisi, bumbu pedas.", "Gluten (tepung)", "Camilan segitiga khas Bandung buat kamu yang berani pedas. Seru jadi tantangan bareng teman, siapa yang paling kuat?"], "peyeum": ["Peyeum (tape singkong), gula halus, saus cokelat.", "", "Rasa khas Bandung dalam bentuk camilan kekinian. Peyeum yang manis dengan sedikit asam fermentasi, plus gula halus dan saus cokelat. Wajib dicoba tamu dari luar kota."], "pastaveg": ["Pasta, aneka sayuran.", "Gluten", "Ringan dan segar buat kamu yang mau makan lebih banyak sayur. Makan siang yang nggak bikin ngantuk, jadi masih kuat lanjut keliling."], "tunapasta": ["Pasta, tuna, keju.", "Gluten, ikan, susu", "Tuna yang gurih dengan saus keju yang creamy. Comfort food yang bikin kenyang setelah hari yang panjang."], "aglio": ["Spaghetti, bawang putih, minyak zaitun, cabai, ayam goreng krispi.", "Gluten (pasta, ayam tepung)", "Pasta Italia dengan aroma bawang putih dan minyak zaitun, ditemani ayam goreng renyah. Atur pedasnya sendiri: Regular (tidak pedas), ** Mild (sedang), atau *** Hot (sangat pedas)."], "mee": ["Mi atau bihun (pilih salah satu), bumbu, sayuran.", "Gluten (jika memilih mi)", "Masakan rumahan yang selalu bikin kangen. Pilih mi yang kenyal atau bihun yang lebih ringan sesuai selera."], "sausage": ["Nasi, sosis, bakso.", "", "Nasi goreng sosis dan bakso yang disukai semua umur. Pilihan aman buat makan bareng keluarga, termasuk si kecil."], "selametan": ["Nasi (Putih / Daun Jeruk / Tutug Tempe), ayam goreng galangal, perkedel, tumis sayuran, sambal, kerupuk.", "", "Terinspirasi dari tradisi syukuran, paket nasi lengkap ini pas buat merayakan momen spesial: ulang tahun, kelulusan, atau sekadar bersyukur hari ini. Pilih nasinya: putih, daun jeruk yang harum, atau tutug tempe yang gurih."], "teriyaki": ["Daging sapi atau ayam (pilih salah satu), saus teriyaki, nasi.", "Kedelai (saus teriyaki)", "Saus teriyaki yang manis gurih dengan pilihan sapi atau ayam, plus nasi hangat. Rasanya cocok buat semua orang, pas buat makan siang bareng rekan kerja."], "asamiga": ["Iga, kuah asam segar, sayuran, nasi.", "", "Kuahnya asam segar dan bikin nafsu makan naik, apalagi waktu cuaca panas atau badan lagi capek. Ringan tapi tetap bikin kenyang."], "sopiga": ["Iga, kuah kaldu, sayuran, nasi.", "", "Kuah kaldu yang gurih dan hangat, rasanya kayak masakan rumah. Teman terbaik di tengah udara sejuk Dago."], "goang": ["Ayam goreng tepung, sambal goang, nasi putih, timun, tomat, selada.", "Gluten (tepung)", "Ayam goreng renyah dengan sambal goang khas Sunda yang segar dan pedas, lengkap dengan nasi dan lalapan. Buat kamu yang mau makan ala Sunda."], "greenchilli": ["Nasi, cabai hijau, bawang goreng, kerupuk, jeruk nipis.", "", "Nasi goreng hijau dengan pedas segar dari cabai hijau, buat pencinta pedas yang mau sensasi beda. Peras jeruk nipisnya biar makin segar."], "cuanki": ["Bakso aci, tahu, kuah kaldu, seledri, bawang goreng, jeruk nipis.", "Gluten (tepung)", "Jajanan berkuah khas Bandung yang hangat dan gurih, isi bakso aci dan tahu. Cocok buat nostalgia jajanan zaman sekolah atau ngenalin rasa Bandung ke teman dari luar kota."], "terasi": ["Nasi, ayam, sambal terasi, telur mata sapi, kerupuk, lalapan.", "Telur, terasi (udang)", "Buat kamu yang kangen rasa Nusantara yang berani: nasi goreng sambal terasi yang gurih, pedas, dan harum, lengkap dengan telur mata sapi, kerupuk, dan lalapan."], "spaghetti": ["Spaghetti, saus daging tomat, keju parut, peterseli.", "Gluten, susu (keju)", "Pasta klasik dengan saus daging tomat yang gurih dan sedikit manis asam, tidak pedas. Favorit keluarga dan aman buat anak-anak."]};
 M.forEach(m=>{const d=DETAIL[m.id];if(d){m.b=d[0];m.a=d[1];m.s=d[2]}if(!m.i){m.i="il_"+m.id;m.il=1}});
@@ -945,9 +964,34 @@ function kirimKunjungan(sel,t){
  if(!SCRIPT_URL)return;
  const mn=t.kasir.filter(l=>!l.disc).map(l=>l.n+" x"+l.q).join("; ");
  const pilihan=sel.map(x=>x.nama+" x"+Q[x.id]).join("; ")+(mn?" | Menu: "+mn:""),jumlah=sel.reduce((a,x)=>a+Q[x.id],0);
- if(KODE+pilihan===lastSig)return;lastSig=KODE+pilihan;
- try{fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({kode:KODE,pilihan,jumlah})}).catch(()=>{})}catch(e){}
+ const sig=KODE+pilihan+Math.round(t.tot);if(sig===lastSig)return;lastSig=sig;
+ try{fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({kode:KODE,pilihan,jumlah,total:Math.round(t.tot)})}).catch(()=>{})}catch(e){}
 }
+
+// ====== KONFIRMASI PEMBAYARAN OLEH PETUGAS ======
+// Tombol "Saya sudah bayar" terkunci. Web pengunjung mengecek status kodenya ke Sheets tiap 5 detik;
+// begitu petugas menekan Lunas di halaman #petugas, status jadi Lunas dan halaman ini terbuka sendiri.
+let cekTimer=null,cekGagal=0;
+function mulaiCek(){if(cekTimer||!SCRIPT_URL)return;cekTimer=setInterval(()=>{if(VIEW!=="pesanan"||PAID.t||document.hidden){if(PAID.t||VIEW!=="pesanan"){clearInterval(cekTimer);cekTimer=null}return}cekStatus(true)},5000)}
+function cekStatus(diam){if(!SCRIPT_URL||!KODE||PAID.t)return;const m=$("#cekmsg");if(m&&!diam)m.textContent="Mengecek…";
+ fetch(SCRIPT_URL+"?status="+encodeURIComponent(KODE)+"&t="+Date.now()).then(r=>r.json()).then(d=>{cekGagal=0;
+  if(d&&d.status==="Lunas"){PAID.t=true;saveK();clearInterval(cekTimer);cekTimer=null;if(VIEW==="pesanan")renderPesanan();renderNav();return}
+  const mm=$("#cekmsg");if(mm&&!diam)mm.textContent="Belum dikonfirmasi petugas. Halaman ini mengecek otomatis.";
+ }).catch(()=>{cekGagal++;const mm=$("#cekmsg");if(mm&&(!diam||cekGagal>2))mm.textContent="Koneksi bermasalah. Pastikan internet menyala, lalu tekan Cek status sekarang."})}
+const PT={pin:"",list:[]};try{PT.pin=sessionStorage.getItem("selasar_pt")||""}catch(e){}
+function ptApi(q){return fetch(SCRIPT_URL+"?petugas="+q+"&pin="+encodeURIComponent(PT.pin)+"&t="+Date.now()).then(r=>r.json())}
+function renderPetugas(){const w=$("#petugaswrap");if(!w)return;
+ const head=`<p class="eyebrow">Khusus petugas Selasar</p><h1 style="font-size:clamp(32px,5vw,48px)">Konfirmasi Pembayaran</h1>`;
+ if(!PT.pin){w.innerHTML=head+`<p class="lead">Masukkan PIN petugas. PIN diatur di Google Sheets, tab Petugas.</p><form id="ptform" class="findrow" style="align-items:flex-end"><label style="display:flex;flex-direction:column;gap:6px;font-weight:600">PIN petugas<input id="ptpin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" style="font-size:20px;padding:10px 12px;border:1.5px solid #d9d0c5;width:180px" aria-describedby="ptmsg"></label><button class="btn red" type="submit">Masuk</button></form><p class="ptmsg" id="ptmsg" aria-live="polite" style="color:#a8261c"></p>`;
+  const f=$("#ptform");f.onsubmit=e=>{e.preventDefault();const v=$("#ptpin").value.trim();if(!v){$("#ptmsg").textContent="Isi PIN dulu.";return}PT.pin=v;$("#ptmsg").textContent="Mengecek PIN…";
+   ptApi("daftar").then(d=>{if(d.ok){try{sessionStorage.setItem("selasar_pt",PT.pin);localStorage.setItem("selasar_pt_dev","1")}catch(e){}PT.list=d.daftar||[];renderPetugas()}else{PT.pin="";$("#ptmsg").textContent=d.pesan||"PIN salah."}}).catch(()=>{PT.pin="";$("#ptmsg").textContent="Tidak bisa terhubung. Cek internet, lalu coba lagi."})};
+  $("#ptpin").oninput=()=>{$("#ptmsg").textContent=""};return}
+ const rows=PT.list.length?PT.list.map(r=>`<div class="ptrow"><div><b>${E(r.kode)}</b><small>${rp(num(r.total))} · ${E(r.jam)} · ${E(String(r.pilihan||"").slice(0,90))}</small></div><button class="btn red" data-ptlunas="${E(r.kode)}">Lunas</button></div>`).join(""):`<div class="empty"><h3>Belum ada yang menunggu</h3><p>Kode baru muncul di sini setelah pengunjung membuka halaman Kode & Bayar.</p></div>`;
+ w.innerHTML=head+`<p class="lead">Cocokkan kode dan jumlah di layar pengunjung dengan uang yang masuk (QRIS, transfer, atau tunai). Lalu tekan <strong>Lunas</strong>.</p><p class="ptmsg" id="ptmsg" aria-live="polite" style="color:#2e7d4f"></p>${rows}<div class="findrow"><button class="btn ghost" data-ptmuat="1">↻ Muat ulang</button><button class="btn ghost" data-ptkeluar="1">Keluar dari mode petugas</button></div><p class="note2">Daftar diperbarui otomatis tiap 10 detik. Hanya kode hari ini yang tampil. HP ini akan langsung membuka halaman petugas setiap kali web dibuka, sampai kamu menekan Keluar dari mode petugas.</p>`;
+ clearInterval(PT.timer);PT.timer=setInterval(()=>{if(VIEW!=="petugas"||!PT.pin){clearInterval(PT.timer);return}if(!document.hidden)ptMuat(true)},10000)}
+function ptMuat(diam){if(!PT.pin)return;const m=$("#ptmsg");if(m&&!diam)m.textContent="Memuat…";ptApi("daftar").then(d=>{if(!d.ok){PT.pin="";renderPetugas();return}PT.list=d.daftar||[];renderPetugas()}).catch(()=>{const mm=$("#ptmsg");if(mm)mm.textContent="Tidak bisa terhubung. Coba lagi."})}
+function ptLunas(kode,btn){btn.disabled=true;btn.textContent="Menyimpan…";ptApi("lunas&kode="+encodeURIComponent(kode)).then(d=>{if(!d.ok){btn.disabled=false;btn.textContent="Lunas";const m=$("#ptmsg");if(m){m.style.color="#a8261c";m.textContent=d.pesan||"Gagal menyimpan."}return}
+ PT.list=PT.list.filter(r=>r.kode!==kode);renderPetugas();const m=$("#ptmsg");if(m)m.textContent=kode+" lunas. Layar pengunjung terbuka dalam beberapa detik."}).catch(()=>{btn.disabled=false;btn.textContent="Lunas";const m=$("#ptmsg");if(m){m.style.color="#a8261c";m.textContent="Tidak bisa terhubung. Coba lagi."}})}
 // kode 5 karakter tanpa huruf/angka yang mirip (0 O 1 I L), misalnya SSA-7KQ4M
 function buatKode(){const H="23456789ABCDEFGHJKMNPQRSTUVWXYZ";let a;
  try{a=crypto.getRandomValues(new Uint32Array(5))}catch(e){a=Array.from({length:5},()=>Math.floor(Math.random()*4294967296))}
@@ -963,8 +1007,8 @@ function renderPesanan(){
  if(!KODE){KODE=buatKode();saveK()}
  const t=lines();
  w.innerHTML=head+kodeBox()+(PAID.t?paidBox("Sudah dibayar","Tiket dan menu paketmu sudah lunas. Selamat menikmati Selasar Sunaryo Art Space."):`<p class="lead" style="margin:0 0 10px">Bayar <strong>${rp(t.tot)}</strong> lewat QRIS atau transfer, lalu tunjukkan kode <strong>${KODE}</strong> ke petugas loket. Tanganmu dicap sebagai tanda masuk.</p>${bayarBox()}`)
- +totalBox(true)+`<div class="findrow">${PAID.t?`<button class="btn red" data-go="feeling">Mulai jelajah ruang →</button>`:`<button class="btn red" data-paid="t">✓ Saya sudah bayar</button><button class="btn ghost" data-go="tiket">Ubah pilihan</button>`}</div>`;
- kirimKunjungan(sel,t);
+ +totalBox(true)+(PAID.t?"":`<div class="waitbox" role="status"><span class="pk2">⏳</span><div><b>Menunggu konfirmasi petugas</b><p>Setelah bayar, tunjukkan layar ini ke kasir atau loket tiket. Petugas mencocokkan kode <strong>${KODE}</strong> dan jumlahnya, lalu halaman ini terbuka sendiri.</p><p id="cekmsg" aria-live="polite" style="font-size:13px;opacity:.85"></p><button class="btn ghost" data-cek="1" style="margin-top:8px">Cek status sekarang</button></div></div>`)+`<div class="findrow">${PAID.t?`<button class="btn red" data-go="feeling">Mulai jelajah ruang →</button>`:`<button class="btn locked" data-locked="1" aria-disabled="true">🔒 Saya sudah bayar</button><button class="btn ghost" data-go="tiket">Ubah pilihan</button>`}</div>`;
+ kirimKunjungan(sel,t);if(!PAID.t)mulaiCek();
 }
 function renderKopi(){const w=$("#kopiwrap"),t=lines(),items=t.menu;
  const head=`<p class="eyebrow">Langkah 4 · Setelah jelajah ruang</p><h1 style="font-size:clamp(34px,5vw,52px)">Mampir ke Kopi Selasar</h1><div class="info"><div class="trio3"><figure><img src="images/u_kopiarea.jpg" alt="Area Kopi Selasar"><figcaption>Area Kopi Selasar</figcaption></figure><figure><img src="images/u_kopi.jpg" alt="Kopi Selasar"><figcaption>Kopi Selasar</figcaption></figure><figure><img src="images/u_kasir.jpg" alt="Kasir dan pemesanan Kopi Selasar"><figcaption>Kasir dan pemesanan</figcaption></figure></div></div>`;
@@ -1024,8 +1068,11 @@ async function loadSheets(){
   assignMenus();
   renderCats();renderHomeRec();if(PAGES[cur][0]==="art-match")renderMatch()}}}catch(e){}
 }
-$("#flowov").innerHTML=stepHTML(-1);renderCats();renderMoods();renderFeelcard();renderPameran();loadSheets();loadMore();loadRuang();
-go(document.getElementById("s-"+location.hash.slice(1))?location.hash.slice(1):"welcome");
+renderCats();renderMoods();renderFeelcard();renderPameran();loadSheets();loadMore();loadRuang();
+// HP kasir yang pernah masuk sebagai petugas langsung membuka halaman petugas (misalnya dari ikon di layar utama)
+let devPT=false;try{devPT=localStorage.getItem("selasar_pt_dev")==="1"}catch(e){}
+const h0=location.hash.slice(1);
+go(document.getElementById("s-"+h0)?h0:(devPT?"petugas":"welcome"));
 }
 </script>
 </body>
